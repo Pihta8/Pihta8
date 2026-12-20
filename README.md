@@ -1,16 +1,52 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Pihta8/Pihta8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=42&duration=1000&pause=3000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=900&height=110&lines=Pihta8;JavaScript · HTML · CSS;PHP · Git · GitHub;Pihta8)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Статистика
+
+<div align="center">
+
+<img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pihta8&theme=github_dark"
+    height="180"
+/>
+
+<img
+    src="https://streak-stats.demolab.com?user=Pihta8&theme=github-dark-blue&hide_border=true&locale=ru"
+    height="180"
+/>
+
+</div>
+
+---
+
+## Языки
+
+<div align="center">
+
+<img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pihta8&theme=github_dark"
+    height="180"
+/>
+
+<img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Pihta8&theme=github_dark"
+    height="180"
+/>
+
+</div>
+
+---
+
+## Активность
+
+<div align="center">
+
+<img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pihta8&theme=github_dark"
+    width="90%"
+/>
+
+</div>
