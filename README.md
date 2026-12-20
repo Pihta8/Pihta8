@@ -1,6 +1,5 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=42&duration=1000&pause=3000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=900&height=110&lines=Pihta8;JavaScript · HTML · CSS;PHP · Git · GitHub;Pihta8)](https://git.io/typing-svg)
 
 </div>
 
